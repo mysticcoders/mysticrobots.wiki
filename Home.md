@@ -14,4 +14,9 @@ Welcome to the mysticrobots wiki!
 
 * 4 color robots are randomly positioned around the board
 
+**Game Play**
+* First 'goal' is randomly selected and players begin their search for the lowest solution.
 
+* When the first player locks in the number of moves for the solution, a 30 second timer starts. Every other player has 30 seconds to try and find a better solution.
+
+> _How players interact with solution selection is up for debate... do we have numbers 1 through 20? and they click on one and that locks them in? or, do they click on a number then click on a 'lock in' button? or, do we have a spot and they have to type the number, then click 'lock in'_
