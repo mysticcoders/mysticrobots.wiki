@@ -30,3 +30,10 @@ Welcome to the mysticrobots wiki!
 **Game End:**
 * Game is done when all 17 'goals' have been completed. The WINNER is the player with the most points at the end of the game.
 > _17 goals is probably arbitrary for an online game. At the creation of each game, the number of puzzles could be selected by the user_
+>> _So we have preset numbers? We can't have any number as there may not be enough users that select that game length, and everyone in one game has to have the same game length. We could have games that are short (10), medium (20), long (30)? Then you get matched up with players who selected the same? Perhaps to start just easier to have a standard game length?_
+
+**Things to consider**
+
+* What parameters are used to group players into games? ie. skill level (how is this measured?)
+> _The classical game mode is much more fun when you're playing against players who are all around your skill level. We need to devise some way that the game groups players of similar skill together into games._
+
