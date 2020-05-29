@@ -29,4 +29,4 @@ Welcome to the mysticrobots wiki!
 
 **Game End:**
 * Game is done when all 17 'goals' have been completed. The WINNER is the player with the most points at the end of the game.
-> _17 goals is probably arbitrary for an online game. At the creation of each game, the number of puzzles could be selected by the user
+> _17 goals is probably arbitrary for an online game. At the creation of each game, the number of puzzles could be selected by the user_
